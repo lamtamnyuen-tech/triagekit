@@ -1,15 +1,9 @@
-import type { NextConfig } from "next";
-
-const nextConfig: NextConfig = {
-  /* config options here */
-};
-
-export default nextConfig;
 /** @type {import('next').NextConfig} */
 const nextConfig = {
-  output: 'export',   // 关键：导出静态 HTML
+  output: 'export',        // 静态导出，Cloudflare Pages 需要
+  trailingSlash: true,     // 推荐加上
   images: {
-    unoptimized: true, // 静态导出需要
+    unoptimized: true,     // 静态导出必须
   },
 };
 
