@@ -278,7 +278,7 @@ export default function Privacy() {
                 </a>
               </p>
               <p>
-                Contact Person: 邓佳豪
+                Contact Person: Jiahao Deng
               </p>
             </div>
           </section>

@@ -28,7 +28,7 @@ export default function Contact() {
               </svg>
             </div>
             <h3 className="mt-5 text-lg font-semibold text-zinc-900">Email</h3>
-            <p className="mt-2 text-sm text-zinc-500">Contact Person: 邓佳豪</p>
+            <p className="mt-2 text-sm text-zinc-500">Contact Person: Jiahao Deng</p>
             <a href="mailto:m18274357873@163.com" className="mt-1 block text-sm font-medium text-indigo-600 hover:underline">
               m18274357873@163.com
             </a>
@@ -41,7 +41,7 @@ export default function Contact() {
               </svg>
             </div>
             <h3 className="mt-5 text-lg font-semibold text-zinc-900">Phone</h3>
-            <p className="mt-2 text-sm text-zinc-500">Contact: 邓佳豪</p>
+            <p className="mt-2 text-sm text-zinc-500">Contact: Jiahao Deng</p>
             <a href="tel:+8618274357873" className="mt-1 block text-sm font-medium text-indigo-600 hover:underline">
               +86 18274357873
             </a>

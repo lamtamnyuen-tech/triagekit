@@ -37,7 +37,7 @@ export default function Footer() {
             <div className="mt-4 space-y-1 text-xs text-zinc-400">
               <p>71-75 Shelton Street, Covent Garden</p>
               <p>London, WC2H 9JQ, United Kingdom</p>
-              <p className="mt-1">Contact: 邓佳豪</p>
+              <p className="mt-1">Contact: Jiahao Deng</p>
             </div>
           </div>
 

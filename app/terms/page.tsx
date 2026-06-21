@@ -270,7 +270,7 @@ export default function Terms() {
                   +86 18274357873
                 </a>
               </p>
-              <p>Contact Person: 邓佳豪</p>
+              <p>Contact Person: Jiahao Deng</p>
             </div>
           </section>
         </div>
