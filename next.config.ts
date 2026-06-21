@@ -1,9 +1,9 @@
 /** @type {import('next').NextConfig} */
 const nextConfig = {
-  output: 'export',        // 静态导出，Cloudflare Pages 需要
-  trailingSlash: true,     // 推荐加上
+  output: 'export',
+  trailingSlash: true,
   images: {
-    unoptimized: true,     // 静态导出必须
+    unoptimized: true,
   },
 };
 

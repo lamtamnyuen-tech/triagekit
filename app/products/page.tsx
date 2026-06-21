@@ -2,9 +2,9 @@ import { Metadata } from "next";
 import Link from "next/link";
 
 export const metadata: Metadata = {
-  title: "Products - CloudNexus",
+  title: "Products - Beijixin",
   description:
-    "Explore CloudNexus products including payment orchestration, analytics dashboards, fraud detection, and API integrations for global businesses.",
+    "Explore Beijixin products including payment orchestration, analytics dashboards, fraud detection, and API integrations for global businesses.",
 };
 
 const products = [
@@ -12,14 +12,14 @@ const products = [
     name: "Payment Orchestration",
     price: "Starting at $99/month",
     description:
-      "Unify all your payment processing through a single API. Accept credit cards, Alipay, WeChat Pay, bank transfers, and 50+ local payment methods worldwide.",
+      "Unify all your payment processing through a single API. Accept credit cards, Alipay, WeChat Pay, bank transfers, and 50+ local payment methods worldwide via Stripe.",
     features: [
       "Stripe, Alipay, WeChat Pay integration",
       "135+ currency support",
       "Smart routing for highest authorization rates",
       "Automatic retry logic for failed payments",
       "Real-time transaction monitoring",
-      "PCI DSS Level 1 compliant",
+      "PCI DSS Level 1 compliant via Stripe",
     ],
     highlight: true,
   },
@@ -57,7 +57,7 @@ const products = [
     name: "API Platform",
     price: "Pay as you go",
     description:
-      "Developer-friendly REST APIs and SDKs with comprehensive documentation. Build custom integrations and extend CloudNexus to fit your exact needs.",
+      "Developer-friendly REST APIs and SDKs with comprehensive documentation. Build custom integrations and extend Beijixin to fit your exact needs.",
     features: [
       "REST & GraphQL APIs",
       "SDKs for Python, Node.js, Java, Go",
@@ -73,7 +73,7 @@ const products = [
 export default function Products() {
   return (
     <>
-      <section className="bg-gradient-to-br from-zinc-50 via-blue-50 to-indigo-50 py-20 sm:py-28">
+      <section className="bg-gradient-to-br from-slate-50 via-indigo-50/50 to-blue-50 py-24 sm:py-32">
         <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
           <div className="mx-auto max-w-3xl text-center">
             <h1 className="text-4xl font-bold tracking-tight text-zinc-900 sm:text-5xl">
@@ -93,24 +93,24 @@ export default function Products() {
             {products.map((product) => (
               <div
                 key={product.name}
-                className={`rounded-xl border p-8 ${
+                className={`rounded-2xl border p-8 transition-all hover:shadow-md ${
                   product.highlight
-                    ? "border-blue-300 bg-blue-50/50 ring-1 ring-blue-200"
+                    ? "border-indigo-300 bg-gradient-to-br from-indigo-50/50 to-blue-50/50 ring-1 ring-indigo-200"
                     : "border-zinc-200 bg-white"
                 }`}
               >
                 {product.highlight && (
-                  <span className="mb-3 inline-block rounded-full bg-blue-600 px-3 py-1 text-xs font-medium text-white">
+                  <span className="mb-3 inline-block rounded-full bg-gradient-to-r from-indigo-600 to-blue-600 px-3.5 py-1 text-xs font-medium text-white">
                     Most Popular
                   </span>
                 )}
                 <h3 className="text-xl font-bold text-zinc-900">{product.name}</h3>
-                <p className="mt-1 text-sm font-semibold text-blue-600">{product.price}</p>
+                <p className="mt-1 text-sm font-semibold text-indigo-600">{product.price}</p>
                 <p className="mt-4 text-sm leading-relaxed text-zinc-600">{product.description}</p>
-                <ul className="mt-6 space-y-2">
+                <ul className="mt-6 space-y-2.5">
                   {product.features.map((f) => (
-                    <li key={f} className="flex items-start gap-2 text-sm text-zinc-600">
-                      <svg className="mt-0.5 h-4 w-4 flex-shrink-0 text-blue-600" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                    <li key={f} className="flex items-start gap-2.5 text-sm text-zinc-600">
+                      <svg className="mt-0.5 h-4 w-4 flex-shrink-0 text-indigo-600" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                         <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M5 13l4 4L19 7" />
                       </svg>
                       {f}
@@ -132,7 +132,7 @@ export default function Products() {
           </p>
           <Link
             href="/contact"
-            className="mt-6 inline-flex h-12 items-center justify-center rounded-lg bg-blue-600 px-8 text-sm font-semibold text-white transition-all hover:bg-blue-700"
+            className="mt-6 inline-flex h-12 items-center justify-center rounded-xl bg-gradient-to-r from-indigo-600 to-blue-600 px-8 text-sm font-semibold text-white shadow-lg shadow-indigo-200 transition-all hover:from-indigo-700 hover:to-blue-700"
           >
             Contact Sales
           </Link>

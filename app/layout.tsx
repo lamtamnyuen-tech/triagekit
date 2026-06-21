@@ -15,15 +15,21 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "CloudNexus - Intelligent Cloud Solutions for Modern Business",
+  title: "Beijixin - Intelligent Cloud Solutions & Payment Orchestration",
   description:
-    "CloudNexus provides enterprise-grade cloud solutions, payment integrations, and digital transformation tools to help businesses scale globally. Trusted by companies worldwide.",
-  keywords: ["cloud solutions", "SaaS", "payment integration", "digital transformation", "business software"],
+    "Beijixin provides enterprise-grade cloud solutions, global payment orchestration with Stripe, Alipay, WeChat Pay, and digital transformation tools to help businesses scale worldwide.",
+  keywords: ["cloud solutions", "payment orchestration", "SaaS", "Alipay integration", "Stripe", "digital transformation", "business software"],
+  metadataBase: new URL("https://beijixin.org"),
   openGraph: {
-    title: "CloudNexus - Intelligent Cloud Solutions",
+    title: "Beijixin - Intelligent Cloud Solutions",
     description:
-      "Enterprise-grade cloud solutions and payment integrations for global businesses.",
+      "Enterprise-grade cloud solutions and payment orchestration for global businesses. Accept Alipay, WeChat Pay, and 50+ payment methods.",
+    url: "https://beijixin.org",
+    siteName: "Beijixin",
     type: "website",
+  },
+  alternates: {
+    canonical: "https://beijixin.org",
   },
 };
 
