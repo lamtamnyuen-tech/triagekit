@@ -30,7 +30,7 @@ export const metadata: Metadata = {
     "duplicate detection",
     "cli",
   ],
-  metadataBase: new URL("https://lamtamnyuen-tech.github.io"),
+  metadataBase: new URL("https://lamtamnyuen-tech.github.io/triagekit"),
   openGraph: {
     title: "triagekit — triage the queue, not the vibes",
     description:
