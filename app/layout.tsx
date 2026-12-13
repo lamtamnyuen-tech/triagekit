@@ -15,21 +15,34 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "Beijixin - Intelligent Cloud Solutions & Payment Orchestration",
+  title: {
+    default: "triagekit — a maintainer triage CLI for GitHub issue queues",
+    template: "%s — triagekit",
+  },
   description:
-    "Beijixin provides enterprise-grade cloud solutions, global payment orchestration with Stripe, Alipay, WeChat Pay, and digital transformation tools to help businesses scale worldwide.",
-  keywords: ["cloud solutions", "payment orchestration", "SaaS", "Alipay integration", "Stripe", "digital transformation", "business software"],
-  metadataBase: new URL("https://beijixin.org"),
+    "Zero-dependency CLI that classifies, prioritizes and deduplicates an issue and PR queue, then writes a digest a maintainer can act on. Includes release notes and repository health checks.",
+  keywords: [
+    "maintainer tools",
+    "issue triage",
+    "github cli",
+    "open source maintenance",
+    "release notes",
+    "duplicate detection",
+    "cli",
+  ],
+  metadataBase: new URL("https://lamtamnyuen-tech.github.io"),
   openGraph: {
-    title: "Beijixin - Intelligent Cloud Solutions",
+    title: "triagekit — triage the queue, not the vibes",
     description:
-      "Enterprise-grade cloud solutions and payment orchestration for global businesses. Accept Alipay, WeChat Pay, and 50+ payment methods.",
-    url: "https://beijixin.org",
-    siteName: "Beijixin",
+      "Turn a messy GitHub issue and PR backlog into a prioritized, deduplicated digest. Zero dependencies, runs offline.",
+    url: "https://lamtamnyuen-tech.github.io/triagekit",
+    siteName: "triagekit",
     type: "website",
   },
-  alternates: {
-    canonical: "https://beijixin.org",
+  twitter: {
+    card: "summary_large_image",
+    title: "triagekit — a maintainer triage CLI",
+    description: "Zero-dependency CLI for issue triage, release notes and repo health.",
   },
 };
 

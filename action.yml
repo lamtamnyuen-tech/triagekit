@@ -1,0 +1,23 @@
+name: triagekit
+description: Triage issues and pull requests, then publish a maintainer digest
+author: triagekit contributors
+
+branding:
+  icon: inbox
+  color: green
+
+inputs:
+  args:
+    description: >-
+      Arguments passed to the triagekit CLI, e.g.
+      "triage --input issues.json --md digest.md --fail-on security"
+    required: false
+    default: health
+
+runs:
+  using: composite
+  steps:
+    - name: Run triagekit
+      shell: bash
+      # The committed dist/ output has no runtime dependencies, so no install step is needed.
+      run: node "$GITHUB_ACTION_PATH/dist/src/cli.js" ${{ inputs.args }}

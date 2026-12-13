@@ -1,18 +1,50 @@
 {
-  "name": "nextjs",
+  "name": "triagekit",
   "version": "0.1.0",
-  "private": true,
+  "description": "Zero-dependency CLI that turns a GitHub issue and PR queue into a prioritized, deduplicated, actionable digest for maintainers.",
+  "license": "MIT",
+  "type": "module",
+  "engines": {
+    "node": ">=20"
+  },
+  "bin": {
+    "triagekit": "./dist/src/cli.js"
+  },
+  "main": "./dist/src/index.js",
+  "types": "./dist/src/index.d.ts",
+  "files": [
+    "dist",
+    "action.yml",
+    "README.md",
+    "LICENSE"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/lamtamnyuen-tech/triagekit.git"
+  },
+  "homepage": "https://lamtamnyuen-tech.github.io/triagekit/",
+  "bugs": {
+    "url": "https://github.com/lamtamnyuen-tech/triagekit/issues"
+  },
+  "keywords": [
+    "maintainer",
+    "triage",
+    "github",
+    "issues",
+    "cli",
+    "open-source",
+    "release-notes"
+  ],
   "scripts": {
-    "dev": "next dev",
-    "build": "next build",
-    "start": "next start",
-    "lint": "eslint"
+    "build": "tsc -p tsconfig.build.json",
+    "typecheck": "tsc -p tsconfig.build.json --noEmit",
+    "test": "npm run build && node --test \"dist/test/*.test.js\"",
+    "lint": "eslint src test app",
+    "demo": "npm run build && node dist/src/cli.js triage --input examples/issues.json",
+    "site:dev": "next dev",
+    "site:build": "next build"
   },
-  "dependencies": {
-    "next": "16.2.4",
-    "react": "19.2.4",
-    "react-dom": "19.2.4"
-  },
+  "dependencies": {},
   "devDependencies": {
     "@tailwindcss/postcss": "^4",
     "@types/node": "^20",
@@ -20,6 +52,9 @@
     "@types/react-dom": "^19",
     "eslint": "^9",
     "eslint-config-next": "16.2.4",
+    "next": "16.2.4",
+    "react": "19.2.4",
+    "react-dom": "19.2.4",
     "tailwindcss": "^4",
     "typescript": "^5"
   }

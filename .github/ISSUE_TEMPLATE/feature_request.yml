@@ -1,0 +1,40 @@
+name: Feature request
+description: Suggest a rule, a command or an output change
+title: "feat: "
+labels: ["enhancement"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        triagekit stays deliberately small. The best proposals start from a real queue that the
+        current rules get wrong.
+  - type: textarea
+    id: problem
+    attributes:
+      label: The problem
+      description: What does your queue look like, and what does triagekit get wrong about it?
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Proposed behaviour
+      description: A flag, a config key, or a rule. Rough ideas are fine.
+    validations:
+      required: true
+  - type: textarea
+    id: alternatives
+    attributes:
+      label: Alternatives considered
+      description: Could a config rule or a wrapper script solve this today?
+    validations:
+      required: false
+  - type: checkboxes
+    id: scope
+    attributes:
+      label: Scope check
+      options:
+        - label: This does not require triagekit to call the GitHub API or store credentials.
+          required: true
+        - label: I am willing to open a pull request for this.
+          required: false

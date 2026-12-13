@@ -1,0 +1,114 @@
+[
+  {
+    "number": 412,
+    "title": "Crash on startup when config file is empty",
+    "body": "Since 2.4.0 the CLI crashes immediately if ~/.config/tk/config.json exists but is empty.\n\nSteps to reproduce:\n1. touch ~/.config/tk/config.json\n2. run tk --version\n\nExpected: defaults are used. Actual: TypeError: Cannot read properties of undefined.\n\nVersion: 2.4.1, Node 20.11, macOS 14",
+    "labels": ["bug", "needs-repro"],
+    "author": { "login": "octo-dev" },
+    "createdAt": "2026-11-02T09:12:00Z",
+    "updatedAt": "2026-12-12T18:03:00Z",
+    "comments": 7,
+    "reactionGroups": [{ "content": "THUMBS_UP", "users": { "totalCount": 12 } }]
+  },
+  {
+    "number": 398,
+    "title": "WebSocket reconnects in an infinite loop after sleep",
+    "body": "After the laptop wakes from sleep the client reconnects forever. CPU spikes to 100% and the connection never recovers.\n\nSteps to reproduce: connect, suspend the machine, resume.\nVersion: 2.3.0, Linux",
+    "labels": ["bug"],
+    "author": { "login": "lena-k" },
+    "createdAt": "2026-10-21T11:00:00Z",
+    "updatedAt": "2026-12-01T08:20:00Z",
+    "comments": 4
+  },
+  {
+    "number": 431,
+    "title": "Infinite reconnect loop after laptop resume",
+    "body": "Client keeps attempting to reconnect after the machine wakes up. Same as the websocket sleep problem: it reconnects endlessly, burns CPU and never recovers. Version 2.3.0 on Linux.",
+    "labels": [],
+    "author": { "login": "marcus" },
+    "createdAt": "2026-12-05T10:00:00Z",
+    "updatedAt": "2026-12-05T10:00:00Z",
+    "comments": 1
+  },
+  {
+    "number": 402,
+    "title": "Token leaked in debug logs",
+    "body": "When DEBUG=* the auth token is printed in plain text in the logs, which is a security risk when logs are shipped to a third party service.",
+    "labels": ["security"],
+    "author": { "login": "sec-researcher" },
+    "createdAt": "2026-11-18T07:45:00Z",
+    "updatedAt": "2026-12-13T21:10:00Z",
+    "comments": 2
+  },
+  {
+    "number": 419,
+    "title": "支持 bun 安装吗？",
+    "body": "请问能不能增加 bun 安装的支持？现在用 bun install 会报错，社区里很多人都在用 bun 了。",
+    "labels": [],
+    "author": { "login": "xiaoyu" },
+    "createdAt": "2026-11-27T13:30:00Z",
+    "updatedAt": "2026-11-28T02:00:00Z",
+    "comments": 3
+  },
+  {
+    "number": 405,
+    "title": "Docs: typo in the retry example",
+    "body": "The README retry example calls `retry(3)` but the signature is `retry({ attempts: 3 })`. The example as written throws.",
+    "labels": ["documentation"],
+    "author": { "login": "docs-amy" },
+    "createdAt": "2026-11-20T16:00:00Z",
+    "updatedAt": "2026-11-20T16:00:00Z",
+    "comments": 0
+  },
+  {
+    "number": 288,
+    "title": "Add a --json output mode",
+    "body": "It would be great to get machine readable output so CI can consume the result. Right now everyone parses the human output with regex.",
+    "labels": ["enhancement"],
+    "author": { "login": "pipe-worker" },
+    "createdAt": "2026-08-14T09:00:00Z",
+    "updatedAt": "2026-09-02T10:00:00Z",
+    "comments": 11,
+    "reactionGroups": [{ "content": "THUMBS_UP", "users": { "totalCount": 31 } }]
+  },
+  {
+    "number": 377,
+    "title": "Memory grows until the process is killed",
+    "body": "Long running workers grow to 2GB RSS over 6 hours and then get OOM killed. Heap snapshot attached.\n\nSteps to reproduce: run the worker for 6h with the default queue.\nVersion: 2.2.4, Node 20",
+    "labels": ["bug", "performance"],
+    "author": { "login": "ops-team" },
+    "createdAt": "2026-10-02T08:00:00Z",
+    "updatedAt": "2026-10-02T08:00:00Z",
+    "comments": 6
+  },
+  {
+    "number": 344,
+    "title": "How do I rotate credentials without downtime?",
+    "body": "Is there a documented way to rotate credentials while requests are in flight?",
+    "labels": ["question"],
+    "author": { "login": "newbie" },
+    "createdAt": "2026-09-11T12:00:00Z",
+    "updatedAt": "2026-09-11T12:00:00Z",
+    "comments": 1
+  },
+  {
+    "number": 440,
+    "title": "Fix flaky retry test",
+    "body": "The retry test depends on wall clock timing and fails on slow CI runners.",
+    "labels": [],
+    "author": { "login": "ci-bot" },
+    "createdAt": "2026-12-10T09:30:00Z",
+    "updatedAt": "2026-12-10T09:30:00Z",
+    "isDraft": true,
+    "url": "https://github.com/lamtamnyuen-tech/triagekit/pull/440"
+  },
+  {
+    "number": 300,
+    "title": "Bump express from 4.18.1 to 4.19.2",
+    "body": "Automated dependency update.",
+    "labels": ["dependencies"],
+    "author": { "login": "dependabot[bot]" },
+    "createdAt": "2026-09-01T00:00:00Z",
+    "updatedAt": "2026-09-01T00:00:00Z"
+  }
+]

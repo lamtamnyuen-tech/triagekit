@@ -1,0 +1,8 @@
+blank_issues_enabled: true
+contact_links:
+  - name: Documentation
+    url: https://lamtamnyuen-tech.github.io/triagekit/docs/
+    about: Install, CLI reference, configuration and automation recipes.
+  - name: Report a security issue
+    url: https://github.com/lamtamnyuen-tech/triagekit/security/advisories/new
+    about: Please do not open a public issue for vulnerabilities.

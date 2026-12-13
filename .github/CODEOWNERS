@@ -1,0 +1,10 @@
+# Everything in this repository is maintained by the project maintainer.
+# See CONTRIBUTING.md for review expectations.
+* @lamtamnyuen-tech
+
+# The CLI, its rules and the tests move together.
+/src/    @lamtamnyuen-tech
+/test/   @lamtamnyuen-tech
+
+# Documentation site.
+/app/    @lamtamnyuen-tech

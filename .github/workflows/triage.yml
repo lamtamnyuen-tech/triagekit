@@ -1,0 +1,41 @@
+name: Weekly triage
+
+on:
+  schedule:
+    - cron: "0 8 * * 1"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  issues: read
+
+jobs:
+  digest:
+    name: Publish the maintainer digest
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Export the queue
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh issue list --state open --limit 500 \
+            --json number,title,body,labels,author,createdAt,updatedAt,comments \
+            > issues.json
+
+      - name: Triage with this repository's own build
+        run: |
+          node dist/src/cli.js triage \
+            --input issues.json \
+            --md digest.md \
+            --repo "$GITHUB_REPOSITORY"
+
+      - name: Publish to the job summary
+        run: cat digest.md >> "$GITHUB_STEP_SUMMARY"
+
+      - uses: actions/upload-artifact@v4
+        with:
+          name: triage-digest
+          path: digest.md
+          retention-days: 30
